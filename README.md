@@ -1,5 +1,7 @@
 # Rummy
 
+[![CI](https://github.com/Dufyzy/Rummikub-Rummy/actions/workflows/ci.yml/badge.svg)](https://github.com/Dufyzy/Rummikub-Rummy/actions/workflows/ci.yml)
+
 Juego de fichas inspirado en Rummikub para **2 a 4 personas**, en tiempo real y desde el navegador. Crea una sala, comparte el código o enlace y juega desde una computadora o un teléfono. No hace falta crear una cuenta.
 
 **[Jugar Rummy en línea](https://rummy-253i.onrender.com/)**
@@ -155,8 +157,14 @@ npm --prefix server test      # Compila el servidor y ejecuta sus pruebas
 npm --prefix client run build # Comprueba tipos y genera client/dist/
 ```
 
+GitHub Actions ejecuta ambos comandos en cada pull request y al subir cambios a `main`. [Flujo de CI](.github/workflows/ci.yml)
+
 ### Evolución del proyecto
 
 - **Primera versión:** salas multijugador, reglas y turnos validados por el servidor, soporte móvil y arranque con Docker.
 - **Experiencia de juego:** reparto animado, movimiento de grupos completos, nueva paleta de fichas y resaltado de jugadas confirmadas.
 - **Interacción entre jugadores:** chat de sala, reacciones a mensajes y en la mesa, avisos visuales y sonidos para mensajes y cambios de turno.
+
+## Licencia
+
+El código se publica bajo la [licencia MIT](LICENSE).
